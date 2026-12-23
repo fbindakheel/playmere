@@ -3,16 +3,17 @@
 Measured 23 December 2026 with Playmere 0.1.0-beta.1 or a slightly earlier build, as noted. Unmeasured items are listed as such.
 
 ## Real gaming PC
-i7-14700K, RTX 4080, 32 GB, Windows 11 Pro, 2560 × 1440 at 280 Hz, other programs open, 50 installed games. Measured with an earlier build (0.1.0), before the last fixes.
+i7-14700K, RTX 4080, 32 GB, Windows 11 Pro, 2560 × 1440 at 280 Hz, other programs open, 50 installed games. Measured with the released portable version.
 
 | | Goal | Result |
 |---|---|---|
-| First start with a new library | under 1,500 ms | 939 ms |
-| Later starts (two) | under 750 ms | 253 and 272 ms |
-| First scan of all stores | | 455 ms |
+| Start with an existing library | under 750 ms | 462 ms (first start of the new version) |
+| Check all stores again | | 127 ms |
 | CPU when idle (one reading) | under 0.5% | 0.00% |
-| Memory, 7 processes added up | under 150 MB | **528 MB, missed** |
+| Memory, 7 processes added up | under 150 MB | **512 MB, missed** |
 | Effect on game frame rate | under 1% | **not measured** |
+
+An earlier build on the same PC took 939 ms for its first start with a new library, 253 to 536 ms for later starts, and 455 ms for the first scan of 50 games.
 
 The memory total counts memory shared between processes more than once. Most of it belongs to WebView2, which draws the window.
 

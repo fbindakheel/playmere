@@ -50,7 +50,7 @@ The beta is **not code-signed**, so Windows SmartScreen may warn you. [Installat
 64-bit Windows 11, or Windows 10 version 1809 or later, with Microsoft WebView2 (included in Windows 11). GPU temperature, power and clock need an NVIDIA card.
 
 ## Speed
-On an i7-14700K with an RTX 4080, using a slightly earlier build: 0.25 to 0.27 seconds to start after the first run, 50 games found in 0.46 seconds, and no measurable CPU use when idle. **Memory use is 528 MB, far above the 150 MB goal, and the very first start on a new PC can take several seconds.** [Benchmarks](docs/BENCHMARKS.md) has the method and the results that are less flattering.
+Measured with this release on an i7-14700K with an RTX 4080 and 50 installed games: 0.46 seconds to start, and no measurable CPU use when idle. **Memory use is 512 MB, far above the 150 MB goal, and the very first start on a new PC can take several seconds.** [Benchmarks](docs/BENCHMARKS.md) has the method and the results that are less flattering.
 
 ## Privacy and safety
 No account, ads or tracking. Your library stays on your PC. Playmere does not touch anti-cheat, DRM or store logins. See [Privacy](PRIVACY.md) and [Security](SECURITY.md).
@@ -70,6 +70,8 @@ Lower memory use, more testing with real saves and mods, checks of the remaining
 **Is it connected to Nexus Mods or a game store?** No.
 
 ## Help
+Start with [Troubleshooting](docs/TROUBLESHOOTING.md). For a bug or an idea, [open an issue](https://github.com/fbindakheel/playmere/issues/new/choose). For a security problem, [report it privately](SECURITY.md).
+
 [User guide](docs/USER_GUIDE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Known limitations](docs/KNOWN_LIMITATIONS.md) · [How it works](docs/ARCHITECTURE.md) · [Changelog](CHANGELOG.md) · [Report a problem](https://github.com/fbindakheel/playmere/issues) · [Contributing](CONTRIBUTING.md)
 
 Built with Tauri, Rust, React, TypeScript and SQLite. © 2026 fbindakheel.

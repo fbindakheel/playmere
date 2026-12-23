@@ -1,6 +1,8 @@
 # Security
 
-**Report a vulnerability privately** with [Report a vulnerability](https://github.com/fbindakheel/playmere/security/advisories/new). Please do not open a public issue. Only the newest version receives fixes.
+**Report a vulnerability privately** with [Report a vulnerability](https://github.com/fbindakheel/playmere/security/advisories/new). You need a GitHub account; only you and the maintainer can see the report. Please do not open a public issue.
+
+Include the version (*Settings › About*), what an attacker could do, and the steps to reproduce it. Leave out API keys, account names, save files and anything else private. Only the newest version receives fixes.
 
 ## How the app protects you
 - Runs without administrator rights. A game is started as administrator only if you turn that on for it, and Windows still asks.
