@@ -1,0 +1,13 @@
+Playmere
+Copyright (c) 2026 fbindakheel. All rights reserved.
+
+You may download this beta and use it free of charge on your own computers.
+You may not sell, rent, modify or redistribute it, or offer it for download
+elsewhere, without written permission.
+
+The software is provided "as is", without warranty of any kind, express or
+implied. To the extent the law allows, the author is not liable for any damage
+arising from its use.
+
+The app includes open-source software, which keeps its own licences. They are
+listed in THIRD_PARTY_NOTICES.txt beside the installed program.

@@ -1,0 +1,26 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: { label: Version, description: "Settings › About", placeholder: 0.1.0-beta.1 }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes: { label: Which download?, options: [Setup.exe, MSI, Portable] }
+    validations: { required: true }
+  - type: input
+    id: windows
+    attributes: { label: Windows version, placeholder: Windows 11 24H2 }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: What did you do, and what happened? }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What did you expect? }
+  - type: textarea
+    id: log
+    attributes: { label: Log, description: "Newest file in the logs folder. Read it first; it can contain game titles and paths. Never post API keys.", render: text }

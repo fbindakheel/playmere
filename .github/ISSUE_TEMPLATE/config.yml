@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/fbindakheel/playmere/security/advisories/new
+    about: Report it privately, not in an issue.
+  - name: Troubleshooting
+    url: https://github.com/fbindakheel/playmere/blob/main/docs/TROUBLESHOOTING.md
+    about: Answers to common questions.
