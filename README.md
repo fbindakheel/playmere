@@ -12,12 +12,14 @@
 *Screenshots show the real app with made-up games.*
 
 ## Download
-| | |
+### [Download for Windows — Recommended Setup](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/Playmere-Setup-x64.exe)
+Best for most people. 5.5 MB, no administrator rights needed.
+
+| Other downloads | |
 |---|---|
-| **[Setup](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/Playmere-Setup-x64.exe)** | Best for most people. No administrator rights needed. |
-| [Portable .zip](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/Playmere-Portable-x64.zip) | Unzip and run. Data stays in its folder. |
-| [MSI](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/Playmere-x64.msi) | For managed PCs. Needs administrator rights. |
-| [SHA-256 sums](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) | To check your download. |
+| [MSI Installer](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/Playmere-x64.msi) | For managed PCs. 7.5 MB, needs administrator rights. |
+| [Portable Edition](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/Playmere-Portable-x64.zip) | Unzip and run. 7.4 MB, data stays in its folder. |
+| [SHA256 Checksums](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) | To check your download. |
 
 These links work once the first beta is on the [releases page](https://github.com/fbindakheel/playmere/releases).
 
