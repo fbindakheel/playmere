@@ -21,7 +21,7 @@ Best for most people. 5.5 MB, no administrator rights needed.
 | [Portable Edition](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/Playmere-Portable-x64.zip) | Unzip and run. 7.4 MB, data stays in its folder. |
 | [SHA256 Checksums](https://github.com/fbindakheel/playmere/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) | To check your download. |
 
-These links work once the first beta is on the [releases page](https://github.com/fbindakheel/playmere/releases).
+All versions and release notes are on the [releases page](https://github.com/fbindakheel/playmere/releases).
 
 The beta is **not code-signed**, so Windows SmartScreen may warn you. [Installation](docs/INSTALLATION.md) explains the message and how to check your download.
 
